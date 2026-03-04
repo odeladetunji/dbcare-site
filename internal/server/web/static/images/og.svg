@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFF1AB"/><stop offset="1" stop-color="#A9E79A"/></linearGradient></defs>
+<rect width="1200" height="630" rx="48" fill="url(#g)"/>
+<rect x="64" y="64" width="1072" height="502" rx="40" fill="rgba(255,255,255,0.40)" stroke="rgba(11,27,16,0.10)"/>
+<text x="120" y="210" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="72" font-weight="900" fill="#07160C">dbcareteam</text>
+<text x="120" y="290" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="34" font-weight="700" fill="rgba(7,22,12,0.65)">Daily challenges + AI insights</text>
+<text x="120" y="360" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="28" fill="rgba(7,22,12,0.60)">Choose a challenge. Check in daily. Get smarter recommendations.</text>
+<rect x="120" y="410" width="320" height="74" rx="22" fill="#0B74FF" opacity="0.92"/>
+<text x="160" y="458" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="26" font-weight="900" fill="white">Get the app</text>
+</svg>
