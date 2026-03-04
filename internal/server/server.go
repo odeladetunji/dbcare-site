@@ -64,7 +64,7 @@ func New() (*Server, error) {
 	r.GET("/", func(c *gin.Context) {
 		c.HTML(200, "index.html", gin.H{
 			"Title":       "dbcareteam",
-			"Description": "A premium challenge-based health tracker with daily check-ins, accountability, and AI insights.",
+			"Description": "A challenge-based health tracker with daily check-ins, accountability, and AI insights.",
 		})
 	})
 
